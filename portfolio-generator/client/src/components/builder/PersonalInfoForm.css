@@ -1,0 +1,51 @@
+/* ── PERSONAL INFO FORM — XYZON LIGHT ── */
+.personal-form { display:flex; flex-direction:column; gap:18px; }
+
+.photo-section { display:flex; gap:20px; align-items:center; background:#fff; border:1.5px solid var(--border); border-radius:var(--radius-lg); padding:20px; box-shadow:var(--shadow-sm); }
+.photo-preview-wrap { flex-shrink:0; }
+.photo-preview { position:relative; width:88px; height:88px; }
+.photo-img { width:88px; height:88px; border-radius:50%; object-fit:cover; border:3px solid var(--orange); display:block; }
+.photo-remove { position:absolute; top:-4px; right:-4px; width:22px; height:22px; border-radius:50%; background:var(--orange); color:#fff; border:2px solid #fff; cursor:pointer; font-size:.7rem; display:flex; align-items:center; justify-content:center; box-shadow:var(--shadow-sm); }
+.photo-placeholder { width:88px; height:88px; border-radius:50%; background:var(--orange-bg); border:2px dashed rgba(240,90,40,.4); display:flex; flex-direction:column; align-items:center; justify-content:center; cursor:pointer; gap:4px; transition:var(--transition); }
+.photo-placeholder:hover { background:var(--orange-bg); border-color:var(--orange); }
+.photo-placeholder-icon { font-size:1.8rem; opacity:.5; }
+.photo-placeholder-text { font-size:.62rem; color:var(--orange); font-weight:700; }
+.photo-actions h4 { font-size:.95rem; font-weight:700; color:var(--navy); margin-bottom:4px; }
+.photo-actions p  { font-size:.78rem; color:var(--text-muted); margin-bottom:12px; line-height:1.4; }
+.photo-btns { display:flex; gap:8px; flex-wrap:wrap; }
+
+.resume-upload-box { background:#fff; border:1.5px solid rgba(46,125,50,.3); border-radius:var(--radius-lg); padding:20px; display:flex; flex-direction:column; gap:13px; box-shadow:var(--shadow-sm); }
+.resume-header { display:flex; align-items:center; gap:14px; }
+.resume-header h4 { font-size:.94rem; font-weight:700; color:var(--navy); margin-bottom:3px; }
+.resume-header p  { font-size:.78rem; color:var(--text-muted); line-height:1.4; }
+
+.resume-drop-zone { border:2px dashed rgba(46,125,50,.35); border-radius:var(--radius); padding:22px 16px; cursor:pointer; transition:var(--transition); display:flex; align-items:center; justify-content:center; min-height:88px; background:rgba(232,245,233,.3); }
+.resume-drop-zone:hover,.resume-drop-zone.drag-over { border-color:#2e7d32; background:rgba(232,245,233,.6); }
+.resume-prompt { display:flex; flex-direction:column; align-items:center; gap:6px; font-size:.88rem; color:var(--text-muted); text-align:center; }
+.resume-prompt span { color:#2e7d32; text-decoration:underline; }
+
+.resume-parsing { display:flex; align-items:center; gap:16px; }
+.parse-dots { display:flex; gap:5px; }
+.parse-dots div { width:8px; height:8px; border-radius:50%; background:var(--orange); animation:pdot 1.2s ease-in-out infinite; }
+.parse-dots div:nth-child(2) { animation-delay:.2s; }
+.parse-dots div:nth-child(3) { animation-delay:.4s; }
+@keyframes pdot { 0%,100%{opacity:.3;transform:scale(.8)} 50%{opacity:1;transform:scale(1.2)} }
+.parse-title { font-size:.9rem; color:var(--navy); font-weight:700; }
+.parse-sub   { font-size:.76rem; color:var(--text-muted); }
+
+.resume-done { display:flex; align-items:center; gap:14px; }
+.resume-filename { font-size:.86rem; color:#1b5e20; font-weight:700; }
+.resume-reupload { font-size:.74rem; color:var(--text-muted); }
+
+.parse-result { padding:10px 14px; border-radius:8px; font-size:.79rem; line-height:1.5; }
+.parse-result.success { background:#e8f5e9; color:#1b5e20; border:1.5px solid rgba(46,125,50,.25); font-weight:600; }
+.parse-result.error   { background:#fce4ec; color:#c62828; border:1.5px solid rgba(220,53,69,.2); }
+
+.github-import-box { background:var(--gray-50); border:1.5px solid var(--border); border-radius:var(--radius-lg); padding:18px; }
+.github-import-header { display:flex; align-items:center; gap:12px; margin-bottom:12px; }
+.github-import-header h4 { font-size:.93rem; font-weight:700; color:var(--navy); margin-bottom:2px; }
+.github-import-header p  { font-size:.78rem; color:var(--text-muted); }
+.github-import-row { display:flex; gap:10px; }
+.github-import-row .form-input { flex:1; }
+
+@media (max-width:600px) { .photo-section { flex-direction:column; align-items:flex-start; } }

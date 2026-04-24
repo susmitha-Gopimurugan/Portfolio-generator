@@ -1,0 +1,25 @@
+/* ── EXPERIENCE FORM — XYZON LIGHT ── */
+.exp-form { display:flex; flex-direction:column; gap:16px; }
+.exp-card { }
+.exp-card-title { font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:18px; display:flex; align-items:center; gap:8px; }
+
+.present-badge { background:#e8f5e9; border:1.5px solid rgba(46,125,50,.25); color:#1b5e20; padding:10px 14px; border-radius:var(--radius); font-size:.88rem; font-weight:600; }
+.current-check { display:flex; align-items:center; gap:7px; margin-top:8px; font-size:.82rem; color:var(--text-muted); cursor:pointer; font-weight:600; }
+.current-check input { accent-color:var(--orange); width:16px; height:16px; }
+.field-hint { font-size:.74rem; color:var(--text-muted); margin-top:5px; }
+.exp-actions { display:flex; justify-content:flex-end; gap:10px; margin-top:4px; }
+
+.add-btn { width:100%; display:flex; align-items:center; justify-content:center; gap:10px; padding:15px; border:2px dashed rgba(26,31,94,.2); border-radius:var(--radius-lg); background:var(--gray-50); color:var(--navy); cursor:pointer; transition:var(--transition); font-family:'Plus Jakarta Sans',sans-serif; font-size:.9rem; font-weight:700; }
+.add-btn:hover { border-color:var(--orange); background:var(--orange-bg); color:var(--orange); }
+.add-btn-icon { width:28px; height:28px; border-radius:50%; background:rgba(26,31,94,.1); display:flex; align-items:center; justify-content:center; font-size:1rem; }
+
+.exp-list { display:flex; flex-direction:column; gap:0; padding-left:20px; border-left:2px solid var(--border); }
+.exp-item { position:relative; display:flex; gap:14px; align-items:flex-start; padding:0 0 18px; }
+.exp-item-dot { position:absolute; left:-27px; top:6px; width:12px; height:12px; border-radius:50%; border:2px solid #fff; box-shadow:0 0 0 2px var(--border); }
+.exp-item-body { flex:1; background:#fff; border:1.5px solid var(--border); border-radius:var(--radius-lg); padding:14px 16px; box-shadow:var(--shadow-sm); transition:var(--transition); }
+.exp-item-body:hover { border-color:var(--orange); }
+.exp-item-role    { font-weight:800; font-size:.92rem; color:var(--navy); margin-bottom:2px; }
+.exp-item-company { color:var(--orange); font-size:.84rem; font-weight:700; margin-bottom:3px; }
+.exp-item-date    { font-size:.74rem; color:var(--text-muted); margin-bottom:6px; font-weight:600; }
+.exp-item-desc    { font-size:.8rem; color:var(--text-body); line-height:1.5; }
+.exp-item-actions { display:flex; gap:5px; flex-shrink:0; }

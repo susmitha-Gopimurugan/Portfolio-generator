@@ -1,0 +1,80 @@
+/* ── QR MODAL — XYZON COLORS ONLY, UI UNCHANGED ── */
+.qr-overlay {
+  position: fixed; inset: 0; background: rgba(26,31,94,0.6); backdrop-filter: blur(6px);
+  z-index: 200; display: flex; align-items: center; justify-content: center; padding: 20px;
+}
+.qr-modal {
+  background: #fff; border: 1.5px solid var(--border);
+  border-radius: 24px; width: 100%; max-width: 580px; max-height: 90vh;
+  overflow-y: auto; box-shadow: 0 24px 60px rgba(26,31,94,0.2);
+  animation: fadeIn 0.25s ease;
+}
+.qr-modal-header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  padding: 20px 24px 16px; border-bottom: 1px solid var(--border);
+}
+.qr-modal-header h3 { font-size: 1rem; font-weight: 800; color: var(--navy); margin-bottom: 2px; }
+.qr-modal-header p { font-size: 0.78rem; color: var(--text-muted); }
+
+.qr-tabs {
+  display: flex; border-bottom: 1px solid var(--border);
+}
+.qr-tab {
+  flex: 1; padding: 11px 16px; background: none; border: none; cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.83rem; color: var(--text-muted);
+  transition: all 0.2s; border-bottom: 2px solid transparent; font-weight: 600;
+}
+.qr-tab:hover { color: var(--navy); }
+.qr-tab.active { color: var(--orange); border-bottom-color: var(--orange); background: var(--orange-bg); }
+
+.qr-modal-body { display: flex; gap: 22px; padding: 22px 24px; flex-wrap: wrap; }
+
+.qr-preview-wrap {
+  display: flex; flex-direction: column; align-items: center; gap: 10px; flex-shrink: 0;
+}
+.qr-img-wrap {
+  width: 160px; height: 160px; border-radius: 12px;
+  border: 2px solid var(--border); overflow: hidden;
+  display: flex; align-items: center; justify-content: center; background: #fff;
+}
+.qr-image { width: 100%; height: 100%; display: block; }
+.qr-loading { display: flex; gap: 5px; }
+.qr-loading .parse-dot, .parse-dot {
+  width: 8px; height: 8px; border-radius: 50%; background: var(--orange);
+  animation: pulseDot 1.2s ease-in-out infinite;
+}
+.qr-loading .parse-dot:nth-child(2), .parse-dot:nth-child(2) { animation-delay: 0.2s; }
+.qr-loading .parse-dot:nth-child(3), .parse-dot:nth-child(3) { animation-delay: 0.4s; }
+@keyframes pulseDot { 0%,100%{opacity:0.3;transform:scale(0.8)} 50%{opacity:1;transform:scale(1.2)} }
+.qr-empty { display: flex; flex-direction: column; align-items: center; gap: 6px; color: var(--text-muted); font-size: 0.72rem; text-align: center; }
+
+.qr-settings { flex: 1; min-width: 200px; display: flex; flex-direction: column; gap: 13px; }
+
+.qr-notice {
+  display: flex; gap: 9px; background: var(--orange-bg); border: 1px solid rgba(240,90,40,0.25);
+  border-radius: 10px; padding: 10px 13px; font-size: 0.78rem; color: var(--text-muted); line-height: 1.6;
+}
+.qr-notice strong { color: var(--orange); }
+.qr-notice em { color: var(--navy); font-style: normal; font-weight: 600; }
+
+.url-input-row { display: flex; gap: 8px; }
+.url-input-row .form-input { flex: 1; }
+.color-row { display: flex; gap: 8px; align-items: center; }
+.color-pick { width: 44px; height: 38px; border-radius: 8px; border: 1.5px solid var(--border); background: none; cursor: pointer; padding: 2px; }
+.color-hex { flex: 1; font-family: monospace; font-size: 0.8rem; }
+
+/* Deploy Guide */
+.deploy-guide { padding: 20px 24px 24px; }
+.deploy-guide h4 { font-size: 1rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+.deploy-guide > p { font-size: 0.83rem; color: var(--text-muted); margin-bottom: 18px; }
+.deploy-option { background: var(--gray-50); border: 1.5px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+.deploy-option-header { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.deploy-badge { padding: 3px 10px; border-radius: 8px; font-size: 0.72rem; font-weight: 700; }
+.deploy-badge.netlify { background: var(--orange-bg); color: var(--orange); border: 1px solid rgba(240,90,40,0.25); }
+.deploy-badge.github  { background: rgba(26,31,94,0.1); color: var(--navy); border: 1px solid rgba(26,31,94,0.2); }
+.deploy-badge.vercel  { background: rgba(26,31,94,0.1); color: var(--navy); border: 1px solid rgba(26,31,94,0.2); }
+.deploy-time { font-size: 0.72rem; color: var(--text-muted); margin-left: auto; }
+.deploy-option ol { padding-left: 20px; }
+.deploy-option li { font-size: 0.8rem; color: var(--text-body); line-height: 1.8; }
+.deploy-option a { color: var(--orange); }
+.deploy-option code { background: var(--orange-bg); color: var(--orange); padding: 1px 6px; border-radius: 4px; font-size: 0.78rem; }

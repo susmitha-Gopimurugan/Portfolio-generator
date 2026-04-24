@@ -1,0 +1,71 @@
+/* ── THEME FORM — XYZON LIGHT ── */
+.theme-form { display:flex; flex-direction:column; gap:22px; }
+.theme-section { display:flex; flex-direction:column; gap:12px; }
+.theme-section-title {
+  font-size:.9rem; font-weight:700; color:var(--navy);
+  display:flex; align-items:center; gap:7px;
+  padding-bottom:8px; border-bottom:1.5px solid var(--border);
+}
+
+/* Color presets grid */
+.color-presets {
+  display:grid; grid-template-columns:repeat(3,1fr); gap:10px;
+}
+.preset-btn {
+  border:1.5px solid var(--border); border-radius:var(--radius);
+  padding:10px 12px; background:#fff; cursor:pointer;
+  transition:var(--transition); box-shadow:var(--shadow-sm);
+  display:flex; align-items:center; gap:8px;
+}
+.preset-btn:hover { border-color:var(--orange); box-shadow:var(--shadow-md); transform:translateY(-1px); }
+.preset-btn.active { border-color:var(--orange); box-shadow:0 0 0 2px rgba(240,90,40,.2); }
+.preset-swatch { display:flex; gap:4px; flex-shrink:0; }
+.swatch-p,.swatch-a { width:16px; height:16px; border-radius:50%; border:1px solid rgba(0,0,0,.08); }
+.preset-btn span { font-size:.8rem; font-weight:600; color:var(--navy); }
+
+/* Custom color inputs */
+.color-input-row { display:flex; align-items:center; gap:8px; }
+.color-swatch-input {
+  width:40px; height:38px; border-radius:8px;
+  border:1.5px solid var(--border); cursor:pointer;
+  padding:2px; background:none; flex-shrink:0;
+}
+
+/* Font grid */
+.font-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.font-btn {
+  padding:12px 14px; border:1.5px solid var(--border); border-radius:var(--radius);
+  background:#fff; cursor:pointer; transition:var(--transition); text-align:left;
+  box-shadow:var(--shadow-sm); display:flex; flex-direction:column; gap:2px;
+}
+.font-btn:hover { border-color:var(--orange); background:var(--orange-bg); }
+.font-btn.active { border-color:var(--orange); background:var(--orange-bg); box-shadow:0 0 0 1px var(--orange); }
+.font-btn span { font-size:.72rem; color:var(--text-muted); font-family:inherit; }
+.font-btn { font-size:.9rem; font-weight:600; color:var(--navy); }
+
+/* ── Theme Preview — LIGHT card ── */
+.theme-preview-card {
+  border:1.5px solid var(--border);
+  border-radius:var(--radius-lg);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.tp-nav-bar {
+  display:flex; align-items:center; gap:10px;
+  padding:10px 16px; color:#fff;
+}
+.tp-dot { width:8px; height:8px; border-radius:50%; background:rgba(255,255,255,.5); }
+.tp-nav-text { font-size:.82rem; font-weight:700; color:#fff; }
+.tp-body { background:#fff; padding:16px 18px; }
+.tp-name {
+  font-size:1.1rem; font-weight:800; color:var(--navy); margin-bottom:3px;
+}
+.tp-title { font-size:.82rem; font-weight:600; margin-bottom:10px; }
+.tp-skill-row { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px; }
+.tp-skill {
+  font-size:.74rem; padding:3px 10px; border-radius:20px; font-weight:600;
+}
+.tp-btn {
+  display:inline-block; padding:8px 20px; border-radius:8px;
+  font-size:.82rem; font-weight:700; color:#fff;
+}

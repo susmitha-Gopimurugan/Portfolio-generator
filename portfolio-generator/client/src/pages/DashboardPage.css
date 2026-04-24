@@ -1,0 +1,65 @@
+.dash-page { min-height:100vh; background:var(--off-white); display:flex; flex-direction:column; }
+
+/* Header */
+.dash-header { display:flex; align-items:center; justify-content:space-between; padding:14px 40px; background:#fff; border-bottom:1.5px solid var(--border); box-shadow:0 2px 8px rgba(26,31,94,.06); position:sticky; top:0; z-index:50; }
+.dash-logo { display:flex; align-items:center; gap:10px; }
+.dash-logo-icon { width:36px; height:36px; background:var(--orange); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:1.1rem; }
+.dash-logo-text { font-family:'Outfit',sans-serif; font-weight:800; font-size:1.1rem; color:var(--navy); }
+.dash-logo-text span { color:var(--orange); }
+.dash-header-right { display:flex; align-items:center; gap:10px; }
+.dash-user { display:flex; align-items:center; gap:8px; }
+.dash-avatar { width:30px; height:30px; border-radius:50%; background:linear-gradient(135deg,var(--orange),var(--navy)); display:flex; align-items:center; justify-content:center; color:#fff; font-size:.82rem; font-weight:800; }
+.dash-user-name { font-size:.86rem; font-weight:600; color:var(--navy); }
+
+/* Hero */
+.dash-hero { position:relative; overflow:hidden; padding:52px 40px 44px; text-align:center; }
+.dash-hero-orb { position:absolute; border-radius:50%; filter:blur(80px); opacity:.18; }
+.dash-orb-1 { width:400px; height:400px; background:var(--orange); top:-140px; left:-100px; }
+.dash-orb-2 { width:320px; height:320px; background:var(--navy); bottom:-100px; right:-80px; }
+.dash-hero-content { position:relative; z-index:1; }
+.dash-hero-content h1 { font-family:'Outfit',sans-serif; font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; color:var(--navy); margin-bottom:8px; }
+.dash-hero-content p { font-size:1.05rem; color:var(--text-muted); }
+
+/* Cards */
+.dash-cards { display:grid; grid-template-columns:1fr 1fr; gap:24px; max-width:1000px; margin:0 auto; padding:0 40px 48px; }
+.dash-card {
+  background:#fff; border:2px solid var(--border); border-radius:var(--radius-xl);
+  padding:32px; cursor:pointer; transition:var(--transition);
+  display:flex; flex-direction:column; gap:20px;
+  box-shadow:var(--shadow-sm);
+}
+.dash-card:hover { border-color:var(--navy); box-shadow:var(--shadow-lg); transform:translateY(-4px); }
+.dash-card-builder:hover { border-color:var(--navy); }
+.dash-card-jobmatch:hover { border-color:var(--orange); }
+.dash-card-icon { font-size:2.8rem; line-height:1; }
+.dash-card-body h2 { font-family:'Outfit',sans-serif; font-size:1.35rem; font-weight:800; color:var(--navy); margin-bottom:10px; }
+.dash-card-body p { font-size:.9rem; color:var(--text-muted); line-height:1.7; margin-bottom:14px; }
+.dash-feature-list { list-style:none; display:flex; flex-direction:column; gap:6px; }
+.dash-feature-list li { font-size:.84rem; color:var(--text-body); font-weight:500; }
+.dash-card-btn {
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:12px 24px; border-radius:var(--radius); border:none; cursor:pointer;
+  background:var(--navy); color:#fff; font-family:'Plus Jakarta Sans',sans-serif;
+  font-size:.92rem; font-weight:700; transition:var(--transition); margin-top:auto;
+}
+.dash-card-btn:hover { background:var(--navy-mid); transform:translateY(-1px); }
+.dash-card-btn-orange { background:var(--orange); }
+.dash-card-btn-orange:hover { background:var(--orange-lt); }
+
+/* Quick row */
+.dash-quick-row { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; max-width:1000px; margin:0 auto; padding:0 40px 60px; }
+.dash-quick-card { background:#fff; border:1.5px solid var(--border); border-radius:var(--radius-lg); padding:18px; text-align:center; display:flex; flex-direction:column; gap:4px; box-shadow:var(--shadow-sm); }
+.dash-quick-icon { font-size:1.5rem; }
+.dash-quick-card strong { font-family:'Outfit',sans-serif; font-size:1.1rem; font-weight:800; color:var(--navy); }
+.dash-quick-card span { font-size:.74rem; color:var(--text-muted); font-weight:600; }
+
+@media (max-width:768px) {
+  .dash-cards { grid-template-columns:1fr; padding:0 20px 36px; }
+  .dash-quick-row { grid-template-columns:1fr 1fr; padding:0 20px 40px; }
+  .dash-header { padding:12px 20px; }
+  .dash-user-name { display:none; }
+  .dash-hero { padding:36px 20px 28px; }
+}
+@media (max-width:480px) {
+  .dash-quick-row { grid-template-columns:1fr 1fr; }
+}

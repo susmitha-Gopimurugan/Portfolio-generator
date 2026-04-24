@@ -1,0 +1,38 @@
+/* ── MONTH YEAR PICKER — XYZON LIGHT ── */
+.myp-wrap { position:relative; width:100%; }
+
+.myp-trigger {
+  width:100%; display:flex; align-items:center; gap:9px;
+  background:#fff; border:1.5px solid var(--border); color:var(--text);
+  padding:10px 14px; border-radius:var(--radius); cursor:pointer;
+  transition:var(--transition); font-family:'Plus Jakarta Sans',sans-serif; font-size:.93rem; text-align:left;
+}
+.myp-trigger:hover:not(.disabled) { border-color:var(--orange); }
+.myp-trigger.open { border-color:var(--orange); box-shadow:0 0 0 3px rgba(240,90,40,.1); }
+.myp-trigger.disabled { opacity:.5; cursor:not-allowed; background:var(--gray-50); }
+.myp-cal-icon { font-size:.88rem; flex-shrink:0; color:var(--orange); }
+.myp-value { flex:1; color:var(--navy); font-weight:600; }
+.myp-placeholder { flex:1; color:var(--text-muted); }
+.myp-chevron { font-size:.6rem; color:var(--text-muted); flex-shrink:0; }
+
+.myp-dropdown {
+  position:absolute; top:calc(100% + 6px); left:0; right:0; z-index:200;
+  background:#fff; border:1.5px solid var(--border); border-radius:var(--radius-lg);
+  box-shadow:var(--shadow-lg); overflow:hidden; animation:fadeIn .15s ease; min-width:220px;
+}
+
+.myp-header { display:flex; align-items:center; justify-content:space-between; padding:11px 13px; border-bottom:1px solid var(--border); }
+.myp-nav { width:30px; height:30px; border-radius:8px; background:var(--gray-50); border:1.5px solid var(--border); color:var(--navy); cursor:pointer; font-size:1rem; display:flex; align-items:center; justify-content:center; transition:var(--transition); }
+.myp-nav:hover { background:var(--orange-bg); border-color:var(--orange); color:var(--orange); }
+.myp-year-btn { background:none; border:none; color:var(--navy); font-family:'Outfit',sans-serif; font-weight:800; font-size:.95rem; cursor:pointer; padding:4px 8px; border-radius:6px; transition:var(--transition); }
+.myp-year-btn:hover { background:var(--orange-bg); color:var(--orange); }
+
+.myp-months { display:grid; grid-template-columns:repeat(4,1fr); gap:4px; padding:10px; }
+.myp-month { padding:8px 4px; border-radius:8px; background:none; border:1.5px solid transparent; color:var(--text-muted); cursor:pointer; font-family:'Plus Jakarta Sans',sans-serif; font-size:.84rem; font-weight:600; transition:var(--transition); text-align:center; }
+.myp-month:hover { background:var(--orange-bg); color:var(--orange); border-color:rgba(240,90,40,.3); }
+.myp-month.selected { background:var(--orange); color:#fff; border-color:var(--orange); font-weight:700; }
+
+.myp-years { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; padding:10px; max-height:180px; overflow-y:auto; }
+.myp-yr { padding:8px 4px; border-radius:8px; background:none; border:1.5px solid transparent; color:var(--text-muted); cursor:pointer; font-family:'Plus Jakarta Sans',sans-serif; font-size:.84rem; font-weight:600; transition:var(--transition); text-align:center; }
+.myp-yr:hover { background:var(--orange-bg); color:var(--orange); border-color:rgba(240,90,40,.3); }
+.myp-yr.selected { background:var(--orange); color:#fff; border-color:var(--orange); font-weight:700; }

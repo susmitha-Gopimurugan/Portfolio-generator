@@ -1,0 +1,13 @@
+.step-nav { display:flex; flex-direction:column; gap:2px; }
+.step-nav-item {
+  display:flex; align-items:center; gap:10px; padding:9px 12px; border-radius:9px;
+  background:none; border:none; cursor:pointer; color:var(--text-muted);
+  font-family:'Plus Jakarta Sans',sans-serif; font-size:0.84rem; font-weight:500;
+  text-align:left; transition:var(--transition); width:100%;
+}
+.step-nav-item:hover { background:var(--gray-50); color:var(--navy); }
+.step-nav-item.active { background:var(--orange-bg); color:var(--orange); font-weight:700; border:1.5px solid rgba(240,90,40,0.2); }
+.step-nav-item.completed { color:var(--navy); }
+.step-nav-icon { font-size:1rem; min-width:20px; }
+.step-nav-label { flex:1; }
+.step-nav-check { font-size:0.7rem; color:#2e7d32; background:#e8f5e9; width:18px; height:18px; border-radius:50%; display:flex; align-items:center; justify-content:center; }

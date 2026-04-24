@@ -1,0 +1,104 @@
+/* ── SKILLS FORM — XYZON LIGHT ── */
+.skills-form { display:flex; flex-direction:column; gap:18px; }
+
+/* Add skill panel */
+.add-skill-panel {
+  background:#fff; border:1.5px solid var(--border);
+  border-radius:var(--radius-lg); padding:20px;
+  box-shadow:var(--shadow-sm);
+}
+.level-indicator {
+  font-size:.82rem; font-weight:700; margin-left:8px;
+}
+.level-wrap { display:flex; align-items:center; gap:8px; margin-top:8px; }
+.level-label { font-size:.76rem; color:var(--text-muted); font-weight:600; }
+
+/* Popular skills */
+.popular-skills {
+  background:var(--gray-50); border:1.5px solid var(--border);
+  border-radius:var(--radius-lg); padding:16px;
+}
+.popular-header {
+  display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;
+}
+.popular-hint { font-size:.78rem; color:var(--text-muted); }
+.popular-chips { display:flex; flex-wrap:wrap; gap:8px; }
+.popular-chip {
+  padding:5px 12px; border-radius:20px;
+  background:#fff; border:1.5px solid var(--border);
+  color:var(--text-body); font-size:.8rem; cursor:pointer;
+  transition:var(--transition); font-weight:600;
+  font-family:'Plus Jakarta Sans', sans-serif;
+}
+.popular-chip:hover {
+  background:var(--orange-bg); border-color:rgba(240,90,40,.35); color:var(--orange);
+}
+
+/* AI suggest */
+.ai-suggest-panel {
+  background:var(--orange-bg); border:1.5px solid rgba(240,90,40,.25);
+  border-radius:var(--radius-lg); padding:16px;
+}
+.ai-suggest-header { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+.suggest-hint { font-size:.76rem; color:var(--text-muted); }
+.suggest-chips { display:flex; flex-wrap:wrap; gap:7px; margin-top:10px; }
+.suggest-chip {
+  padding:5px 12px; border-radius:20px;
+  background:#fff; border:1.5px solid rgba(240,90,40,.3);
+  color:var(--orange); font-size:.8rem; cursor:pointer;
+  transition:var(--transition); font-weight:700;
+  font-family:'Plus Jakarta Sans', sans-serif;
+}
+.suggest-chip:hover { background:var(--orange); color:#fff; }
+
+/* Skills list */
+.skills-list {
+  background:#fff; border:1.5px solid var(--border);
+  border-radius:var(--radius-lg); overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.skills-list-header {
+  padding:14px 18px 12px;
+  border-bottom:1px solid var(--border);
+  background:var(--gray-50);
+}
+.skills-list-header h4 { font-size:.9rem; font-weight:700; color:var(--navy); }
+.skills-items { display:flex; flex-direction:column; }
+
+/* Single skill row */
+.skill-item {
+  display:flex; align-items:center; gap:14px;
+  padding:12px 18px;
+  border-bottom:1px solid var(--border);
+  transition:background .15s;
+}
+.skill-item:last-child { border-bottom:none; }
+.skill-item:hover { background:var(--gray-50); }
+
+/* Name + category — side by side with clear separation */
+.skill-item-info {
+  display:flex; flex-direction:column; gap:2px;
+  min-width:110px; flex-shrink:0;
+}
+.skill-name {
+  font-weight:700; font-size:.88rem; color:var(--navy);
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+.skill-cat {
+  font-size:.68rem; font-weight:600;
+  color:var(--orange); background:var(--orange-bg);
+  padding:1px 7px; border-radius:20px;
+  border:1px solid rgba(240,90,40,.2);
+  display:inline-block; width:fit-content;
+}
+
+/* Level bar */
+.skill-item-level { flex:1; }
+.skill-bar-wrap { display:flex; align-items:center; gap:8px; }
+.skill-bar-wrap input[type="range"] { flex:1; }
+.skill-pct {
+  font-size:.76rem; font-weight:700; min-width:34px;
+  text-align:right;
+}
+
+.skill-remove { flex-shrink:0; }

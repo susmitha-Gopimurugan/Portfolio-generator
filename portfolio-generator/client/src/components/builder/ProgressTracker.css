@@ -1,0 +1,13 @@
+.pt-wrap { padding:13px; background:var(--gray-50); border:1.5px solid var(--border); border-radius:var(--radius); margin-top:8px; }
+.pt-header { display:flex; justify-content:space-between; margin-bottom:6px; }
+.pt-title { font-size:.72rem; color:var(--text-muted); font-weight:700; text-transform:uppercase; letter-spacing:.05em; }
+.pt-pct   { font-size:.82rem; font-weight:800; }
+.pt-bar   { height:4px; background:var(--gray-200); border-radius:2px; overflow:hidden; margin-bottom:10px; }
+.pt-fill  { height:100%; border-radius:2px; transition:width .5s ease, background .3s; }
+.pt-checks { display:flex; flex-direction:column; gap:4px; }
+.pt-check { display:flex; align-items:center; gap:7px; cursor:pointer; padding:3px 4px; border-radius:6px; transition:var(--transition); }
+.pt-check:hover:not(.done) { background:var(--orange-bg); }
+.pt-check-icon { font-size:.72rem; width:16px; text-align:center; color:var(--text-muted); }
+.pt-check.done .pt-check-icon { color:#2e7d32; font-weight:700; }
+.pt-check-label { font-size:.76rem; color:var(--text-muted); font-weight:600; }
+.pt-check.done .pt-check-label { color:var(--navy); text-decoration:line-through; text-decoration-color:rgba(26,31,94,.3); }
